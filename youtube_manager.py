@@ -1,5 +1,5 @@
 import json
-from operator import index
+
 
 
 def load_data():
